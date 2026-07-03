@@ -81,4 +81,3 @@ Jika preview terlalu mudah muncul:
 ```bash
 python gesture_live_frames.py --camera 1 --open-ratio 0.55
 ```
-# Gesture-Live-Frames-Prototype
